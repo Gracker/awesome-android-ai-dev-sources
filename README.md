@@ -1,6 +1,6 @@
 # Awesome Android AI Dev Sources
 
-![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![License](https://img.shields.io/github/license/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-233-blue)
+![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![License](https://img.shields.io/github/license/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-234-blue)
 
 > 开发者高质量信息源导航 — Android · AI · 工程效率 · 每日自动发现
 
@@ -151,7 +151,7 @@
 
 <a id="ai"></a>
 ## 🧠 AI & LLM
-*AI 领域精选资源（详见 awesome-ai-field-notes）* · 71 个源
+*AI 领域精选资源（详见 awesome-ai-field-notes）* · 72 个源
 
 | 信息源 | 描述 |
 |--------|------|
@@ -227,6 +227,7 @@
 | **fchollet** [𝕏](https://x.com/fchollet) | Keras框架作者，深度学习优化研究者 |
 | **ylecun** [𝕏](https://x.com/ylecun) | 深度学习先驱，专注于计算效率优化和大规模模型应用 |
 | **kevinsxu** [𝕏](https://x.com/kevinsxu) | 开源AI的必要性与重要性分析，反对禁止开源AI的观点 |
+| **PastAGI** [🌐](https://pastagi.com) [📡](https://pastagi.com/rss.xml) | AI 工程实践博客：LLM 评测方法论、prompt 依赖图、推理成本审计与基准怀疑论 |
 
 <a id="generaltech"></a>
 ## 💻 优质技术博客

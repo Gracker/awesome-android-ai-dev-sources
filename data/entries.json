@@ -4627,6 +4627,26 @@
       ],
       "quality": 4,
       "added_date": "2026-06-20"
+    },
+    {
+      "id": "pastagi",
+      "name": "PastAGI",
+      "category": "ai",
+      "author": "James Verlander",
+      "desc": "面向 AI 工程师的实践博客：LLM 评测方法论、prompt 依赖图与重测集瘦身、推理成本审计和基准测试怀疑论，核心文章给出可验证的 serving/eval 计算",
+      "links": {
+        "website": "https://pastagi.com",
+        "rss": "https://pastagi.com/rss.xml"
+      },
+      "tags": [
+        "ai",
+        "llm-evals",
+        "agent-ops",
+        "cost-audit",
+        "engineering-blog"
+      ],
+      "quality": 4,
+      "added_date": "2026-11-30"
     }
   ]
 }

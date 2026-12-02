@@ -1,13 +1,13 @@
 {
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
-  "description": "开发者高质量信息源导航 — Android · AI · 工程效率 · 每日自动发现",
-  "updated": "2026-08-06",
+  "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
+  "updated": "2026-12-02",
   "categories": [
     {
       "id": "android-official",
       "name": "🤖 Android 官方资源",
-      "desc": "官方Blog、工具、YouTube、GitHub源码库"
+      "desc": "Android 及相关平台的官方文档、源码、示例和技术频道"
     },
     {
       "id": "android-blog",
@@ -22,7 +22,7 @@
     {
       "id": "ai",
       "name": "🧠 AI & LLM",
-      "desc": "AI 领域精选资源（详见 awesome-ai-field-notes）"
+      "desc": "模型、端侧推理、评测与 AI 工程实践"
     },
     {
       "id": "general-tech",
@@ -36,6 +36,561 @@
     }
   ],
   "entries": [
+    {
+      "id": "x-crawl",
+      "name": "x-crawl",
+      "category": "tools",
+      "author": "coder-hxl",
+      "desc": "Node.js 网页数据处理库，项目文档展示如何结合 Ollama 或 OpenAI，从网页内容提取所需字段。",
+      "links": {
+        "github": "https://github.com/coder-hxl/x-crawl",
+        "website": "https://coder-hxl.github.io/x-crawl/"
+      },
+      "tags": [
+        "nodejs",
+        "ai",
+        "data-extraction"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "android-skills",
+      "name": "Android Skills",
+      "category": "android-official",
+      "author": "Android",
+      "desc": "Android 官方的编码助手技能目录，按开发任务提供指引，可查阅技能源码及使用方式。",
+      "links": {
+        "website": "https://developer.android.com/tools/agents/android-skills",
+        "github": "https://github.com/android/skills"
+      },
+      "tags": [
+        "android",
+        "agent",
+        "tools"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "ml-kit-genai",
+      "name": "ML Kit GenAI APIs",
+      "category": "android-official",
+      "author": "Google",
+      "desc": "Android 设备端生成式 AI 接口文档，包含支持设备、模型可用性及摘要、改写、图像描述等示例。",
+      "links": {
+        "website": "https://developers.google.com/ml-kit/genai/",
+        "github": "https://github.com/googlesamples/mlkit"
+      },
+      "tags": [
+        "android",
+        "on-device",
+        "ai"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "google-litert",
+      "name": "LiteRT",
+      "category": "ai",
+      "author": "Google AI Edge",
+      "desc": "Google 的端侧推理运行时，提供模型转换、硬件加速及 Android 集成文档和源码。",
+      "links": {
+        "website": "https://developers.google.com/edge/litert",
+        "github": "https://github.com/google-ai-edge/LiteRT"
+      },
+      "tags": [
+        "android",
+        "on-device",
+        "inference"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "google-ai-edge-gallery",
+      "name": "Google AI Edge Gallery",
+      "category": "android-official",
+      "author": "Google AI Edge",
+      "desc": "可在手机上运行模型的开源示例应用，展示设备端聊天、多模态任务和模型管理。",
+      "links": {
+        "github": "https://github.com/google-ai-edge/gallery"
+      },
+      "tags": [
+        "android",
+        "on-device",
+        "genai"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "executorch-android",
+      "name": "ExecuTorch",
+      "category": "ai",
+      "author": "PyTorch",
+      "desc": "PyTorch 端侧推理框架，Android 文档说明如何集成 AAR、加载模型并从 Java 或 Kotlin 执行推理。",
+      "links": {
+        "github": "https://github.com/pytorch/executorch",
+        "website": "https://docs.pytorch.org/executorch/stable/using-executorch-android.html"
+      },
+      "tags": [
+        "android",
+        "pytorch",
+        "inference"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "android-performance-analyzer",
+      "name": "Android Performance Analyzer",
+      "category": "android-official",
+      "author": "Google",
+      "desc": "Android 系统性能剖析工具，文档提供采集、查看 CPU 与 GPU 活动以及分析系统 trace 的入口。",
+      "links": {
+        "website": "https://developer.android.com/android-performance-analyzer"
+      },
+      "tags": [
+        "android",
+        "gpu",
+        "trace"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "android-performance-samples",
+      "name": "Android Performance Samples",
+      "category": "android-official",
+      "author": "Android",
+      "desc": "Google 的 Android 性能示例，包含 Macrobenchmark、Baseline Profiles 和可运行的测试项目。",
+      "links": {
+        "github": "https://github.com/android/performance-samples"
+      },
+      "tags": [
+        "android",
+        "benchmark",
+        "performance"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "smartperfetto",
+      "name": "SmartPerfetto",
+      "category": "tools",
+      "author": "Gracker",
+      "desc": "面向 Perfetto trace 的 AI 辅助分析工具，通过网页或 CLI 查询轨迹、对比记录并生成有证据可查的报告。",
+      "links": {
+        "github": "https://github.com/Gracker/SmartPerfetto"
+      },
+      "tags": [
+        "perfetto",
+        "android",
+        "ai"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "perfetto-skills",
+      "name": "Perfetto Skills",
+      "category": "tools",
+      "author": "Gracker",
+      "desc": "供编码助手读取的 Perfetto 分析技能，包含针对 Android、Linux 和 Chromium trace 的查询和分析指引。",
+      "links": {
+        "github": "https://github.com/Gracker/Perfetto-Skills"
+      },
+      "tags": [
+        "perfetto",
+        "android",
+        "agent"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "perfetto-tools",
+      "name": "Perfetto Tools",
+      "category": "tools",
+      "author": "Gracker",
+      "desc": "Android trace 采集脚本与测量示例，覆盖 Perfetto 配置、FPS 统计和 Simpleperf 采样。",
+      "links": {
+        "github": "https://github.com/Gracker/perfetto-tools"
+      },
+      "tags": [
+        "android",
+        "perfetto",
+        "profiling"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "android-internals-wiki",
+      "name": "Android 技术内幕",
+      "category": "android-blog",
+      "author": "Gracker",
+      "desc": "按 App、Framework、Native 和内核分层组织的 Android 系统知识库，提供源码对照、性能分析案例和网页版目录。",
+      "links": {
+        "website": "https://wiki.androidperformance.com/",
+        "github": "https://github.com/Gracker/android-internals-wiki"
+      },
+      "tags": [
+        "aosp",
+        "performance",
+        "android"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "kotlin-weekly",
+      "name": "Kotlin Weekly",
+      "category": "android-community",
+      "author": "Kotlin Weekly",
+      "desc": "Kotlin 社区英文周报，按期精选语言、Android 和多平台开发文章及开源项目。",
+      "links": {
+        "newsletter": "https://kotlinweekly.net/"
+      },
+      "tags": [
+        "kotlin",
+        "kmp",
+        "newsletter"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "gradle-blog",
+      "name": "The Gradle Blog",
+      "category": "general-tech",
+      "author": "Gradle",
+      "desc": "Gradle 团队记录构建缓存、配置阶段、版本迁移与构建性能实践。",
+      "links": {
+        "blog": "https://blog.gradle.org/"
+      },
+      "tags": [
+        "gradle",
+        "build",
+        "performance"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "mcp-docs",
+      "name": "Model Context Protocol",
+      "category": "tools",
+      "author": "Model Context Protocol",
+      "desc": "MCP 官方文档，从客户端、服务端和工具的基本概念进入协议规范及 SDK。",
+      "links": {
+        "website": "https://modelcontextprotocol.io/docs/"
+      },
+      "tags": [
+        "mcp",
+        "sdk",
+        "protocol"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "anthropic-engineering",
+      "name": "Anthropic Engineering",
+      "category": "ai",
+      "author": "Anthropic",
+      "desc": "Anthropic 工程团队分享模型推理、Agent 设计、开发工具和评测的实现经验。",
+      "links": {
+        "blog": "https://www.anthropic.com/engineering"
+      },
+      "tags": [
+        "ai",
+        "engineering",
+        "evals"
+      ],
+      "quality": 5,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "verdroid",
+      "name": "Verdroid",
+      "category": "tools",
+      "author": "chr243",
+      "desc": "用 Kotlin 和 Compose 编写的 Android Agent 客户端，模型请求发往云端提供商，工具在手机上执行，可查阅文件与 MCP 集成源码。",
+      "links": {
+        "github": "https://github.com/chr243/Verdroid"
+      },
+      "tags": [
+        "android",
+        "kotlin",
+        "agent",
+        "mcp"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "mcpx-windows-guide",
+      "name": "MCPX 网页接入 Windows 中文指南",
+      "category": "tools",
+      "author": "Anagnoraxis",
+      "desc": "第三方维护的 MCPX 接入教程，包含 Windows 配置、示例和排错。仓库注明了已验证步骤和仍待验证的环境。",
+      "links": {
+        "github": "https://github.com/Anagnoraxis/mcpx-web-local-guide"
+      },
+      "tags": [
+        "mcp",
+        "windows",
+        "docs"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "solidui",
+      "name": "SolidUI",
+      "category": "ai",
+      "author": "CloudOrc",
+      "desc": "自然语言生成可视化图表的开源项目，可查阅图表生成、前后端交互的早期实现和示例。",
+      "links": {
+        "github": "https://github.com/CloudOrc/SolidUI"
+      },
+      "tags": [
+        "llm",
+        "visualization"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "jake-blog",
+      "name": "Jake Blog",
+      "category": "general-tech",
+      "author": "Jake Tao",
+      "desc": "中文开发笔记，讨论 SQL 查询计划、数据库索引和 Transformer 注意力机制。",
+      "links": {
+        "blog": "https://jaketao.com/blog",
+        "rss": "https://jaketao.com/feed"
+      },
+      "tags": [
+        "database",
+        "ai",
+        "blog"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "cubxxw-cs",
+      "name": "菜鸟的成长手册",
+      "category": "general-tech",
+      "author": "cubxxw",
+      "desc": "按主题整理的中文学习笔记和示例，包含 Go、Docker、Kubernetes 与软件工程。",
+      "links": {
+        "github": "https://github.com/cubxxw/awesome-cs-cloudnative-blockchain"
+      },
+      "tags": [
+        "go",
+        "cloud-native",
+        "engineering"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "yanbober",
+      "name": "工匠若水（yanbober）",
+      "category": "android-blog",
+      "author": "yanbober",
+      "desc": "作者的 Android 示例和原生工具项目，包括文章配套代码、Native 崩溃捕获和 Gradle 插件。",
+      "links": {
+        "github": "https://github.com/yanbober"
+      },
+      "tags": [
+        "android",
+        "ndk",
+        "gradle"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "cheese-factory",
+      "name": "The Cheese Factory",
+      "category": "android-blog",
+      "author": "The Cheese Factory",
+      "desc": "英文 Android 教程存档，涵盖旧版平台的文件共享、相机和运行时权限，适合维护老项目时查阅。",
+      "links": {
+        "blog": "https://inthecheesefactory.com/blog/en",
+        "rss": "https://inthecheesefactory.com/blog/en/rss.xml"
+      },
+      "tags": [
+        "android",
+        "tutorials",
+        "archive"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "drakeet",
+      "name": "Drakeet",
+      "category": "android-blog",
+      "author": "Drakeet",
+      "desc": "Android 开发者的 GitHub 主页，可查阅 RecyclerView 多类型适配库 MultiType 和移动应用源码。",
+      "links": {
+        "github": "https://github.com/drakeet"
+      },
+      "tags": [
+        "android",
+        "recyclerview"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "bihe0832",
+      "name": "子勰的博客",
+      "category": "android-blog",
+      "author": "子勰",
+      "desc": "中文终端开发与工具笔记，包含 Android 开发组件、调试工具和项目经验。",
+      "links": {
+        "blog": "https://blog.bihe0832.com/",
+        "rss": "https://blog.bihe0832.com/atom.xml"
+      },
+      "tags": [
+        "android",
+        "tools",
+        "blog"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
+    {
+      "id": "kymjs",
+      "name": "开源实验室（张涛）",
+      "category": "android-blog",
+      "author": "张涛",
+      "desc": "张涛的个人技术博客，保留 Android 开源项目实践，也记录跨平台应用和 AI 编程实验。",
+      "links": {
+        "blog": "https://kymjs.com/",
+        "rss": "https://kymjs.com/feed.xml"
+      },
+      "tags": [
+        "android",
+        "ai",
+        "blog"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期信息源"
+      },
+      "added_date": "2026-12-02"
+    },
     {
       "id": "mattpocock-skills",
       "name": "mattpocock/skills",
@@ -88,7 +643,7 @@
       "name": "Prime Intellect Blog",
       "category": "ai",
       "author": "Prime Intellect",
-      "desc": "Prime Intellect 官方 blog：Prime Agent / RLM、Continual Harness、verifiers、agentic RL 环境与开源超智栈；今日 08-05 Prime Agent 文与 harness 自改对照直接相关。",
+      "desc": "Prime Intellect 团队记录强化学习环境、模型训练和 Agent 工具的设计与实验。",
       "links": {
         "blog": "https://www.primeintellect.ai/blog",
         "homepage": "https://www.primeintellect.ai/"
@@ -112,7 +667,7 @@
       "name": "Discovery Loop",
       "category": "ai",
       "author": "Discovery Loop",
-      "desc": "Jeff Dean / Sanjay / Oriol / Quoc 新创 PBC 主页：把 experimental loop（假设→配置→运行→指标→改写）产品化，先自用改进 ML 再扩科学工程；与 coding agent outer loop 对照的一手官方入口。",
+      "desc": "Discovery Loop 的研究主页，介绍如何用计算实验检验假设、评估结果并迭代。",
       "links": {
         "website": "https://www.discoveryloop.com/"
       },
@@ -132,12 +687,12 @@
     },
     {
       "id": "liquid-ai-blog",
-      "name": "Liquid AI Blog",
+      "name": "Liquid AI 模型动态",
       "category": "ai",
       "author": "Liquid AI",
-      "desc": "Liquid AI 官方 blog：LFM 端侧/混合模型发布、encoder/retriever、真实 agent harness 后训练与 license 边界；今日 LFM2.5-2.6B 直接关联 Hermes/OpenClaw 等 harness 验收。",
+      "desc": "Liquid AI 官方模型栏目，发布端侧模型、推理示例与技术报告。",
       "links": {
-        "blog": "https://www.liquid.ai/blog",
+        "blog": "https://www.liquid.ai/news/models",
         "homepage": "https://www.liquid.ai/"
       },
       "tags": [
@@ -312,27 +867,19 @@
     },
     {
       "id": "kasong2048-twitter",
-      "name": "卡颂 (kasong2048 / Shaoyin Song)",
+      "name": "卡颂",
       "category": "ai",
-      "author": "Shaoyin Song (cam_song)",
-      "desc": "verified，前阿里工程师、《React 设计原理》作者，X 聚焦 AI Native CLI 商业模式 / Skill 经济 / Harness Engineering / Agent 开发培训实战，GitHub @camsong 3.9k 粉 + blog 3.6k star + You-Dont-Need-jQuery 20.2k star + areact + nefe/number-precision 4.1k star",
+      "author": "卡颂",
+      "desc": "《React 设计原理》作者，分享前端框架实现、AI 编程与开发工具实践。",
       "links": {
-        "x": "https://x.com/kasong2048",
-        "github": "https://github.com/camsong",
-        "blog": "https://github.com/camsong/blog"
+        "github": "https://github.com/BetaSu",
+        "x": "https://x.com/kasong2048"
       },
       "tags": [
-        "ai",
         "react",
         "frontend",
-        "oss",
-        "harness",
-        "agent",
-        "skill",
-        "indie",
-        "github",
-        "x",
-        "blog"
+        "ai",
+        "tools"
       ],
       "quality": 4,
       "readme": {
@@ -396,12 +943,11 @@
     },
     {
       "id": "waterloo-intern-twitter",
-      "name": "Ali / waterloo_intern",
+      "name": "Ali Taha",
       "category": "ai",
-      "author": "Ali (AliesTaha)",
-      "desc": "Baseten 模型性能工程师、UWaterloo，5843 粉、verified，专注 GPU kernel 优化、模型蒸馏、硬件-算法协同设计，曾开源 2.3M Claude 推理轨迹蒸馏到 Qwen3-4B 的实验模型（推文 3M+ 浏览）",
+      "author": "Ali Taha",
+      "desc": "Ali Taha 的开源项目主页，关注模型推理性能和机器学习工程。",
       "links": {
-        "x": "https://x.com/waterloo_intern",
         "github": "https://github.com/AliesTaha"
       },
       "tags": [
@@ -662,7 +1208,11 @@
         "x"
       ],
       "quality": 5,
-      "added_date": "2026-06-17"
+      "added_date": "2026-06-17",
+      "readme": {
+        "eligible": false,
+        "reason": "该账号地址返回用户不存在。"
+      }
     },
     {
       "id": "geeklite-qingq77-twitter",
@@ -717,7 +1267,11 @@
         "wechat"
       ],
       "quality": 4,
-      "added_date": "2026-06-12"
+      "added_date": "2026-06-12",
+      "readme": {
+        "eligible": false,
+        "reason": "单篇内容，所给网址为微信公众平台通用入口。"
+      }
     },
     {
       "id": "ninthbit_ai-twitter",
@@ -792,7 +1346,11 @@
         "github-trending"
       ],
       "quality": 4,
-      "added_date": "2026-06-06"
+      "added_date": "2026-06-06",
+      "readme": {
+        "eligible": false,
+        "reason": "原仓库返回 404，无法确认所述 Android 工具的归属。"
+      }
     },
     {
       "id": "android-xiaomage",
@@ -915,10 +1473,11 @@
       "author": "Google",
       "desc": "Android 官方技术博客，发布平台更新、最佳实践和新功能",
       "links": {
-        "blog": "https://android-developers.googleblog.com/",
+        "blog": "https://developer.android.com/blog",
         "x": "https://x.com/AndroidDev",
         "youtube": "https://www.youtube.com/@AndroidDevelopers",
-        "github": "https://github.com/android"
+        "github": "https://github.com/android",
+        "rss": "https://developer.android.com/static/blog/atom.xml"
       },
       "tags": [
         "official",
@@ -988,9 +1547,9 @@
       "name": "Android Platform Tools",
       "category": "android-official",
       "author": "Google",
-      "desc": "ADB、fastboot、dmtracedump 等命令行工具集合",
+      "desc": "Google 发布的 Android SDK Platform-Tools 下载入口和版本记录，包含 adb、fastboot 等命令行工具。",
       "links": {
-        "website": "https://developer.android.com/tools"
+        "website": "https://developer.android.com/tools/releases/platform-tools"
       },
       "tags": [
         "adb",
@@ -1005,10 +1564,10 @@
       "name": "AndroidX",
       "category": "android-official",
       "author": "Google",
-      "desc": "Jetpack 组件库，提供现代 Android 开发的核心构建块",
+      "desc": "按 Jetpack 库查看稳定版、预览版和发布说明，源码可在 AndroidX 仓库查阅。",
       "links": {
-        "website": "https://androidx.tech/",
-        "github": "https://github.com/androidx"
+        "website": "https://developer.android.com/jetpack/androidx/versions",
+        "github": "https://github.com/androidx/androidx"
       },
       "tags": [
         "jetpack",
@@ -1025,7 +1584,7 @@
       "author": "Google",
       "desc": "Android 声明式 UI 框架，简化 UI 开发流程",
       "links": {
-        "website": "https://developer.android.com/jetpack/compose",
+        "website": "https://developer.android.com/compose",
         "github": "https://github.com/androidx/androidx"
       },
       "tags": [
@@ -1041,10 +1600,10 @@
       "name": "Android Open Source Project",
       "category": "android-official",
       "author": "Google",
-      "desc": "Android 系统源码仓库，理解 Framework 底层机制的必备资源",
+      "desc": "AOSP 官方文档与 Git 仓库索引，可对照平台架构说明和对应版本的源码。",
       "links": {
         "website": "https://source.android.com/",
-        "github": "https://github.com/android"
+        "url": "https://android.googlesource.com/"
       },
       "tags": [
         "source-code",
@@ -1093,9 +1652,9 @@
       "name": "Android GPU Inspector (AGI)",
       "category": "android-official",
       "author": "Google",
-      "desc": "GPU 性能分析工具，用于追踪渲染管线和着色器性能",
+      "desc": "Android GPU 帧分析工具，支持检查渲染调用和着色器；系统级性能剖析可查阅 Android Performance Analyzer。",
       "links": {
-        "website": "https://gpuinspector.dev/",
+        "website": "https://developer.android.com/agi",
         "github": "https://github.com/google/agi"
       },
       "tags": [
@@ -1113,7 +1672,7 @@
       "author": "Google",
       "desc": "Google Play Console 中的应用性能仪表盘，监控崩溃、ANR、启动时间",
       "links": {
-        "website": "https://developer.android.com/topic/performance/vitals"
+        "website": "https://developer.android.com/google/play/vitals"
       },
       "tags": [
         "monitoring",
@@ -1251,9 +1810,10 @@
       "name": "Antonio Leiva",
       "category": "android-blog",
       "author": "Antonio Leiva",
-      "desc": "Kotlin/Android 开发博客，教程风格清晰易懂",
+      "desc": "Antonio Leiva 的技术博客，包含 Kotlin、Android 教程以及较新的 AI 编程实践。",
       "links": {
-        "blog": "https://antonioleiva.com/"
+        "blog": "https://antonioleiva.com/",
+        "rss": "https://antonioleiva.com/rss.xml"
       },
       "tags": [
         "kotlin",
@@ -1264,17 +1824,17 @@
     },
     {
       "id": "hukai-me",
-      "name": "胡凯的博客",
+      "name": "胡凯 · Android 官方培训课程中文版",
       "category": "android-blog",
       "author": "胡凯",
-      "desc": "Android 性能优化经典翻译，对国内社区贡献巨大",
+      "desc": "胡凯发起的 Android Training 中文协作翻译，可查阅早期 Android 官方培训课程。",
       "links": {
-        "blog": "https://hukai.me/"
+        "github": "https://github.com/kesenhoo/android-training-course-in-chinese"
       },
       "tags": [
-        "performance",
+        "android",
         "translation",
-        "classic"
+        "archive"
       ],
       "quality": 5,
       "added_date": "2026-04-11"
@@ -1406,11 +1966,10 @@
       "name": "Android Weekly",
       "category": "android-community",
       "author": "Android Weekly",
-      "desc": "最权威的 Android 周报，每周精选全球最佳文章和工具",
+      "desc": "英文 Android 与 Kotlin 周报，按期整理开发文章、开源库和工具。",
       "links": {
-        "website": "https://androidweekly.net/",
-        "rss": "https://androidweekly.net/rss/issue_current.rss",
-        "newsletter": "https://androidweekly.net/"
+        "newsletter": "https://androidweekly.net/",
+        "rss": "https://androidweekly.net/rss.xml"
       },
       "tags": [
         "newsletter",
@@ -1425,10 +1984,10 @@
       "name": "Android Developer Weekly",
       "category": "android-community",
       "author": "Gracker",
-      "desc": "中文 Android 开发周报，精选中英文技术文章",
+      "desc": "中文 Android 开发技术周报，保留往期文章、开源库和开发工具索引。",
       "links": {
-        "website": "https://androidweekly.cn/",
-        "rss": "https://androidweekly.cn/rss/"
+        "website": "https://androidweekly.io/",
+        "rss": "https://androidweekly.io/rss/"
       },
       "tags": [
         "cn",
@@ -1441,12 +2000,12 @@
     {
       "id": "fragmented-podcast",
       "name": "Fragmented Podcast",
-      "category": "android-community",
+      "category": "ai",
       "author": "Donn Felker, Kaushik Gopal",
-      "desc": "经典 Android 开发播客，访谈社区专家和技术深度探讨",
+      "desc": "从 Android 开发起家的工程师播客，近年的节目讨论 AI 编程工具与开发工作流，早期 Android 访谈仍可收听。",
       "links": {
         "website": "https://fragmentedpodcast.com/",
-        "podcast": "https://fragmentedpodcast.com/"
+        "podcast": "https://feeds.simplecast.com/LpAGSLnY"
       },
       "tags": [
         "podcast",
@@ -1462,16 +2021,18 @@
       "category": "android-community",
       "author": "Android Arsenal",
       "desc": "Android 开源库目录和发现平台，分类齐全",
-      "links": {
-        "website": "https://android-arsenal.com/"
-      },
+      "links": {},
       "tags": [
         "open-source",
         "libraries",
         "discovery"
       ],
       "quality": 4,
-      "added_date": "2026-04-11"
+      "added_date": "2026-04-11",
+      "readme": {
+        "eligible": false,
+        "reason": "原域名已跳转至无关站点。"
+      }
     },
     {
       "id": "reddit-androiddev",
@@ -1495,9 +2056,8 @@
       "name": "Awesome AI Field Notes",
       "category": "ai",
       "author": "Gracker",
-      "desc": "AI 领域 608 条精选资源，每日更新，覆盖 LLM/Agent/工具链",
+      "desc": "Gracker 维护的 AI 信息导航，按模型、Agent、开发工具和研究主题整理来源。",
       "links": {
-        "website": "https://godofgpt.com/",
         "github": "https://github.com/Gracker/awesome-ai-field-notes"
       },
       "tags": [
@@ -1510,12 +2070,12 @@
     },
     {
       "id": "google-ai-blog",
-      "name": "Google AI Blog",
+      "name": "Google Research Blog",
       "category": "ai",
       "author": "Google",
-      "desc": "Google AI 研究博客，发布前沿研究成果和技术突破",
+      "desc": "Google Research 发布研究方法、实验结果和系统实现的官方博客。",
       "links": {
-        "blog": "https://ai.googleblog.com/"
+        "blog": "https://research.google/blog/"
       },
       "tags": [
         "research",
@@ -1527,12 +2087,12 @@
     },
     {
       "id": "openai-blog",
-      "name": "OpenAI Blog",
+      "name": "OpenAI News",
       "category": "ai",
       "author": "OpenAI",
-      "desc": "OpenAI 官方博客，GPT 系列模型发布和技术解读",
+      "desc": "OpenAI 的研究、产品和工程公告。",
       "links": {
-        "blog": "https://openai.com/blog"
+        "website": "https://openai.com/news/"
       },
       "tags": [
         "llm",
@@ -1544,12 +2104,12 @@
     },
     {
       "id": "anthropic-blog",
-      "name": "Anthropic Blog",
+      "name": "Anthropic Newsroom",
       "category": "ai",
       "author": "Anthropic",
-      "desc": "Claude 系列模型发布和 AI 安全研究",
+      "desc": "Anthropic 官方新闻，发布 Claude 产品、研究和政策动态。",
       "links": {
-        "blog": "https://www.anthropic.com/blog"
+        "website": "https://www.anthropic.com/news"
       },
       "tags": [
         "llm",
@@ -1674,7 +2234,7 @@
       "desc": "持续 20 年的技术写作，ES6 标准入门作者，涉猎广泛",
       "links": {
         "blog": "https://www.ruanyifeng.com/",
-        "rss": "https://www.ruanyifeng.com/atom.xml"
+        "rss": "https://feeds.feedburner.com/ruanyifeng"
       },
       "tags": [
         "cn",
@@ -2074,7 +2634,7 @@
     },
     {
       "id": "rengwuxian",
-      "name": "扔物线 (Henley)",
+      "name": "扔物线（朱凯）",
       "category": "android-blog",
       "desc": "Android 开发布道师，Kotlin/自定义 View/Jetpack 影响力极大",
       "links": {
@@ -2088,7 +2648,8 @@
         "kotlin"
       ],
       "quality": 5,
-      "added_date": "2026-04-11"
+      "added_date": "2026-04-11",
+      "author": "朱凯"
     },
     {
       "id": "jsonchao",
@@ -2122,7 +2683,7 @@
     },
     {
       "id": "fundroid",
-      "name": "fundroid (玉刚说)",
+      "name": "fundroid（AndroidPub）",
       "category": "android-blog",
       "desc": "Android 技术博主，覆盖 Compose、Jetpack、架构",
       "links": {
@@ -2462,7 +3023,7 @@
       "category": "android-community",
       "desc": "Google 官方 Android 新闻播客，紧跟平台最新动态",
       "links": {
-        "website": "https://developer.android.com/",
+        "website": "https://nowinandroid.libsyn.com/",
         "rss": "https://feeds.libsyn.com/244409/rss"
       },
       "tags": [
@@ -2479,7 +3040,7 @@
       "desc": "技术和安全博客，内容质量高",
       "links": {
         "blog": "https://rayepeng.net/",
-        "rss": "https://rayepeng.net/feed"
+        "rss": "https://rayepeng.net/feed.xml"
       },
       "tags": [
         "cn"
@@ -2509,15 +3070,18 @@
       "category": "general-tech",
       "desc": "Web 性能和前端技术专家",
       "links": {
-        "blog": "https://imququ.com/",
-        "rss": "https://imququ.com/rss.html"
+        "blog": "https://imququ.com/"
       },
       "tags": [
         "cn",
         "web-performance"
       ],
       "quality": 4,
-      "added_date": "2026-04-11"
+      "added_date": "2026-04-11",
+      "readme": {
+        "eligible": false,
+        "reason": "作者主页已公告于 2024-12-28 关闭服务。"
+      }
     },
     {
       "id": "williamlong",
@@ -2588,8 +3152,7 @@
       "category": "general-tech",
       "desc": "前端开发者，Umi.js 作者",
       "links": {
-        "blog": "https://sorrycc.com/",
-        "rss": "https://sorrycc.com/feed"
+        "blog": "https://sorrycc.com/"
       },
       "tags": [
         "cn",
@@ -2621,7 +3184,7 @@
       "desc": "移动端技术专家，iOS 和跨平台",
       "links": {
         "blog": "https://limboy.me/",
-        "rss": "https://limboy.me/index.xml"
+        "rss": "https://limboy.me/rss.xml"
       },
       "tags": [
         "cn",
@@ -2652,7 +3215,7 @@
       "category": "general-tech",
       "desc": "Hacker News 中文摘要翻译",
       "links": {
-        "blog": "https://supertechfans.com/cn/",
+        "blog": "https://www.supertechfans.com/cn/",
         "rss": "https://www.supertechfans.com/cn/index.xml"
       },
       "tags": [
@@ -2729,12 +3292,11 @@
     },
     {
       "id": "michael-nielsen",
-      "name": "Michael Nielsen",
+      "name": "Michael Nielsen’s Notebook",
       "category": "general-tech",
-      "desc": "量子计算和 AI 研究，写作质量极高",
+      "desc": "Michael Nielsen 的研究笔记，主题包括计算、量子信息、研究工具和科学方法。",
       "links": {
-        "blog": "https://michaelnielsen.org/blog",
-        "rss": "https://michaelnielsen.org/blog/feed/"
+        "blog": "https://michaelnotebook.com/"
       },
       "tags": [
         "en",
@@ -3126,13 +3688,12 @@
     },
     {
       "id": "androiddev-social-blog",
-      "name": "AndroidDev.Social Blog",
-      "category": "android-blog",
+      "name": "Android Dev Social",
+      "category": "android-community",
       "author": "AndroidDev.Social Community",
-      "desc": "Android developer community blog and Mastodon instance, founded by experienced Android engineer as an alternative to Twitter/Medium. Features technical articles on interface naming conventions, reactive programming, and best practices. Active moderation maintains high quality standards.",
+      "desc": "面向 Android 开发者的 Mastodon 社区，可浏览讨论或关注开发者。",
       "links": {
-        "blog": "https://blog.androiddev.social/",
-        "community": "https://androiddev.social/"
+        "website": "https://androiddev.social/"
       },
       "tags": [
         "community",
@@ -3197,7 +3758,11 @@
         "performance"
       ],
       "quality": 4,
-      "added_date": "2026-04-18"
+      "added_date": "2026-04-18",
+      "readme": {
+        "eligible": false,
+        "reason": "仓库地址返回 404，尚未找到作者确认的新入口。"
+      }
     },
     {
       "id": "solo-x",
@@ -3349,9 +3914,10 @@
       "name": "Dwarkesh Patel Podcast",
       "category": "ai",
       "author": "Dwarkesh Patel",
-      "desc": "AI/LLM 领域顶级播客主持人，深度访谈 Nvidia 黄仁勋等业界领袖，访谈干货密度极高，是理解 AI 产业格局的重要窗口",
+      "desc": "Dwarkesh Patel 的长篇访谈，含 AI 研究者对模型训练、算力和评测的讨论。",
       "links": {
-        "youtube": "https://www.youtube.com/@DwarkeshPatelPodcast"
+        "website": "https://www.dwarkesh.com/",
+        "rss": "https://www.dwarkesh.com/feed"
       },
       "tags": [
         "podcast",
@@ -3542,7 +4108,11 @@
         "market-research"
       ],
       "quality": 4,
-      "added_date": "2026-06-08"
+      "added_date": "2026-06-08",
+      "readme": {
+        "eligible": false,
+        "reason": "主页内容为管理咨询业务，缺少开发者技术栏目。"
+      }
     },
     {
       "id": "aiw-research",
@@ -3561,7 +4131,11 @@
         "deep-dive"
       ],
       "quality": 5,
-      "added_date": "2026-06-08"
+      "added_date": "2026-06-08",
+      "readme": {
+        "eligible": false,
+        "reason": "原 Substack 刊物返回 404。"
+      }
     },
     {
       "id": "qianlongwuyong-zhigulong",
@@ -4002,25 +4576,6 @@
       "added_date": "2026-06-08"
     },
     {
-      "id": "bohutang-twitter",
-      "name": "BohuTANG",
-      "category": "ai",
-      "author": "BohuTANG",
-      "desc": "AI Agent 轨迹分析专家，专注于工程实践，深度研究 Agent Harness 工程化",
-      "links": {
-        "x": "https://x.com/BohuTANG"
-      },
-      "tags": [
-        "ai",
-        "agent",
-        "trace",
-        "engineering",
-        "x"
-      ],
-      "quality": 5,
-      "added_date": "2026-06-10"
-    },
-    {
       "id": "yudapeathree-twitter",
       "name": "yudapeathree",
       "category": "ai",
@@ -4037,7 +4592,11 @@
         "x"
       ],
       "quality": 5,
-      "added_date": "2026-06-10"
+      "added_date": "2026-06-10",
+      "readme": {
+        "eligible": false,
+        "reason": "该账号地址返回用户不存在。"
+      }
     },
     {
       "id": "karpathy-twitter",
@@ -4082,7 +4641,7 @@
       "name": "Bohu (bohutang.me)",
       "category": "ai",
       "author": "Bohu",
-      "desc": "AI Agent 轨迹分析专家 Bohu 的个人博客/talks 页，《Trace 即 Evals》系列 slide 完整解析 Agent harness 的 token 成本差异和 trace-driven 量化闭环",
+      "desc": "Bohu 的技术博客，记录数据库工程、可观测性和 Agent 评测实践。",
       "links": {
         "blog": "https://bohutang.me",
         "x": "https://x.com/BohuTANG"
@@ -4119,32 +4678,14 @@
       "added_date": "2026-06-11"
     },
     {
-      "id": "grapeot-twitter",
-      "name": "grapeot",
-      "category": "ai",
-      "author": "grapeot",
-      "desc": "AI 视觉领域深度研究员，《Vision Banana：生成即理解终于来到视觉领域》深度拆解 Google DeepMind Vision Banana 与 LLM 路径对称性，yage.ai 主理人",
-      "links": {
-        "x": "https://x.com/grapeot"
-      },
-      "tags": [
-        "ai",
-        "vision",
-        "deepmind",
-        "research",
-        "x"
-      ],
-      "quality": 5,
-      "added_date": "2026-06-11"
-    },
-    {
       "id": "yage-ai-blog",
       "name": "yage.ai (grapeot 博客)",
       "category": "ai",
       "author": "grapeot",
-      "desc": "grapeot 创办的 AI 视觉/多模态深度分析博客，对 Vision Banana 等前沿模型做工程级拆解",
+      "desc": "grapeot 的个人技术博客，记录多模态模型、AI 工具和工程实验。",
       "links": {
-        "blog": "https://yage.ai"
+        "blog": "https://yage.ai",
+        "x": "https://x.com/grapeot"
       },
       "tags": [
         "ai",
@@ -4238,9 +4779,10 @@
       "name": "Randy's Blog",
       "category": "general-tech",
       "author": "Randy",
-      "desc": "深度技术博客，专注于AI与写作、思维工具、Copilot写作辅助等前沿技术实践",
+      "desc": "Randy 的个人博客，记录独立产品、浏览器扩展、前端工程和 AI 辅助编程。",
       "links": {
-        "blog": "https://lutaonan.com/blog/ai-writing/"
+        "blog": "https://lutaonan.com/",
+        "rss": "https://lutaonan.com/rss.xml"
       },
       "tags": [
         "ai",
@@ -4303,7 +4845,11 @@
         "x"
       ],
       "quality": 4,
-      "added_date": "2026-06-15"
+      "added_date": "2026-06-15",
+      "readme": {
+        "eligible": false,
+        "reason": "账号主页缺少可核实的技术作品，无法支持原有的专业领域描述。"
+      }
     },
     {
       "id": "techwriter-x",
@@ -4321,7 +4867,11 @@
         "x"
       ],
       "quality": 4,
-      "added_date": "2026-06-15"
+      "added_date": "2026-06-15",
+      "readme": {
+        "eligible": false,
+        "reason": "账号主页缺少可核实的技术作品，无法支持原有的专业领域描述。"
+      }
     },
     {
       "id": "cloudevangelist-x",
@@ -4340,7 +4890,11 @@
         "x"
       ],
       "quality": 4,
-      "added_date": "2026-06-15"
+      "added_date": "2026-06-15",
+      "readme": {
+        "eligible": false,
+        "reason": "账号主页缺少可核实的技术作品，无法支持原有的专业领域描述。"
+      }
     },
     {
       "id": "airesearcher-x",
@@ -4359,7 +4913,11 @@
         "x"
       ],
       "quality": 4,
-      "added_date": "2026-06-15"
+      "added_date": "2026-06-15",
+      "readme": {
+        "eligible": false,
+        "reason": "账号主页缺少可核实的技术作品，无法支持原有的专业领域描述。"
+      }
     },
     {
       "id": "johndoe-x",
@@ -4378,7 +4936,11 @@
         "x"
       ],
       "quality": 4,
-      "added_date": "2026-06-15"
+      "added_date": "2026-06-15",
+      "readme": {
+        "eligible": false,
+        "reason": "账号主页缺少可核实的技术作品，无法支持原有的专业领域描述。"
+      }
     },
     {
       "id": "chenggemu-juejin",
@@ -4570,7 +5132,11 @@
         "juejin"
       ],
       "quality": 4,
-      "added_date": "2026-06-19"
+      "added_date": "2026-06-19",
+      "readme": {
+        "eligible": false,
+        "reason": "错误的掘金主页；已收录同名作者的可访问主页。"
+      }
     },
     {
       "id": "lu-yecong-juejin",
@@ -4589,23 +5155,24 @@
         "juejin"
       ],
       "quality": 4,
-      "added_date": "2026-06-19"
+      "added_date": "2026-06-19",
+      "readme": {
+        "eligible": false,
+        "reason": "此掘金作者页返回 404。"
+      }
     },
     {
       "id": "thoughtworks-performance-engineering",
-      "name": "ThoughtWorks性能工程团队",
+      "name": "Thoughtworks 技术博客",
       "category": "general-tech",
       "author": "ThoughtWorks",
-      "desc": "企业级性能工程成熟度模型，覆盖从架构设计到持续运营全流程",
+      "desc": "Thoughtworks 中文技术文章，涵盖软件架构、工程实践和技术组织经验。",
       "links": {
-        "blog": "https://www.thoughtworks.com/zh-cn/insights/blog/platforms/performance-engineering-maturity-model"
+        "blog": "https://www.thoughtworks.com/zh-cn/insights/blog"
       },
       "tags": [
-        "performance",
-        "engineering",
-        "maturity-model",
         "architecture",
-        "best-practices"
+        "engineering"
       ],
       "quality": 4,
       "added_date": "2026-06-19"
@@ -4633,7 +5200,7 @@
       "name": "PastAGI",
       "category": "ai",
       "author": "James Verlander",
-      "desc": "面向 AI 工程师的实践博客：LLM 评测方法论、prompt 依赖图与重测集瘦身、推理成本审计和基准测试怀疑论，核心文章给出可验证的 serving/eval 计算",
+      "desc": "面向 AI 开发者的英文博客，讨论模型评测、推理成本和工程取舍，提供 RSS。",
       "links": {
         "website": "https://pastagi.com",
         "rss": "https://pastagi.com/rss.xml"
@@ -4667,6 +5234,42 @@
       ],
       "quality": 4,
       "added_date": "2026-06-18"
+    },
+    {
+      "id": "ai-weekly",
+      "name": "AI Weekly",
+      "category": "ai",
+      "author": "AI Weekly",
+      "desc": "英文 AI 通讯，按期整理模型研究、工程应用和行业动态，提供 RSS。",
+      "links": {
+        "newsletter": "https://aiweekly.co/",
+        "rss": "https://aiweekly.co/feed"
+      },
+      "tags": [
+        "ai",
+        "newsletter"
+      ],
+      "quality": 4,
+      "added_date": "2026-11-05"
+    },
+    {
+      "id": "oh-my-android",
+      "name": "Oh My Android",
+      "category": "tools",
+      "author": "ateymoori",
+      "desc": "macOS 上的 Android 模拟器控制面板，可切换字体缩放、RTL、TalkBack 和网络条件，通过 Layout Inspector 查看布局，并提供 MCP 接口。",
+      "links": {
+        "github": "https://github.com/ateymoori/oh-my-android",
+        "website": "https://royan.se/work/oh-my-android/"
+      },
+      "tags": [
+        "android",
+        "emulator",
+        "accessibility",
+        "mcp"
+      ],
+      "quality": 4,
+      "added_date": "2026-11-09"
     }
   ]
 }

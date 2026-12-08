@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "categories": [
     {
       "id": "android-official",
@@ -5270,6 +5270,26 @@
       ],
       "quality": 4,
       "added_date": "2026-11-09"
+    },
+    {
+      "id": "whatishipped",
+      "name": "whatishipped",
+      "category": "tools",
+      "author": "selan-ai",
+      "desc": "Claude Code 技能，按应用实际发布的样子重建移动应用 UI：从 iOS 或 Android 应用的代码中绘制每个屏幕、状态、组件和用户旅程，并对照应用自己的截图校验。",
+      "links": {
+        "github": "https://github.com/selan-ai/whatishipped"
+      },
+      "tags": [
+        "android",
+        "ios",
+        "ui",
+        "claude-code",
+        "agent-skill",
+        "tools"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-08"
     }
   ]
 }

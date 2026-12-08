@@ -1,6 +1,6 @@
 # Awesome Android AI Dev Sources
 
-![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-245-blue)
+![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-246-blue)
 
 > 面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。
 
@@ -22,10 +22,11 @@
 ---
 
 ## 🔥 最近收录
-> 按收录日期排列 · 目录更新于 2026-12-02
+> 按收录日期排列 · 目录更新于 2026-12-08
 
 | 信息源 | 领域 | 描述 |
 |--------|------|------|
+| **whatishipped** [🐙](https://github.com/selan-ai/whatishipped) | 🛠 开发工具 | Claude Code 技能，按应用实际发布的样子重建移动应用 UI：从 iOS 或 Android 应用的代码中绘制每个屏幕、状态、组件和用户旅程，并对照应用自己的截图校验。 |
 | **x-crawl** [🐙](https://github.com/coder-hxl/x-crawl) [🌐](https://coder-hxl.github.io/x-crawl/) | 🛠 开发工具 | Node.js 网页数据处理库，项目文档展示如何结合 Ollama 或 OpenAI，从网页内容提取所需字段。 |
 | **Android Skills** [🌐](https://developer.android.com/tools/agents/android-skills) [🐙](https://github.com/android/skills) | 🤖 Android 官方资源 | Android 官方的编码助手技能目录，按开发任务提供指引，可查阅技能源码及使用方式。 |
 | **ML Kit GenAI APIs** [🌐](https://developers.google.com/ml-kit/genai/) [🐙](https://github.com/googlesamples/mlkit) | 🤖 Android 官方资源 | Android 设备端生成式 AI 接口文档，包含支持设备、模型可用性及摘要、改写、图像描述等示例。 |
@@ -35,7 +36,6 @@
 | **Android Performance Analyzer** [🌐](https://developer.android.com/android-performance-analyzer) | 🤖 Android 官方资源 | Android 系统性能剖析工具，文档提供采集、查看 CPU 与 GPU 活动以及分析系统 trace 的入口。 |
 | **Android Performance Samples** [🐙](https://github.com/android/performance-samples) | 🤖 Android 官方资源 | Google 的 Android 性能示例，包含 Macrobenchmark、Baseline Profiles 和可运行的测试项目。 |
 | **SmartPerfetto** [🐙](https://github.com/Gracker/SmartPerfetto) | 🛠 开发工具 | 面向 Perfetto trace 的 AI 辅助分析工具，通过网页或 CLI 查询轨迹、对比记录并生成有证据可查的报告。 |
-| **Perfetto Skills** [🐙](https://github.com/Gracker/Perfetto-Skills) | 🛠 开发工具 | 供编码助手读取的 Perfetto 分析技能，包含针对 Android、Linux 和 Chromium trace 的查询和分析指引。 |
 
 <a id="androidofficial"></a>
 ## 🤖 Android 官方资源
@@ -286,7 +286,7 @@
 
 <a id="tools"></a>
 ## 🛠 开发工具
-*性能分析、调试、开发效率工具* · 33 个源
+*性能分析、调试、开发效率工具* · 34 个源
 
 | 信息源 | 描述 |
 |--------|------|
@@ -323,6 +323,7 @@
 | **Android Debug MCP** [🐙](https://github.com/lukelmouse-github/android-debug-mcp) | MCP 协议的 Android 运行时调试工具，让 AI Agent 直接读写 Activity 栈、View 树、内存快照、logcat 等运行期状态 |
 | **harmony-next.skills** [🐙](https://github.com/linhay/harmony-next.skills) | 面向 AI 编程助手的 HarmonyOS NEXT 开发者技能包，提供本地 ArkTS/ArkUI/API 参考、DevEco/Emulator/HDC 自动化、UI/UX 审计和 smoke test 模板 |
 | **Oh My Android** [🐙](https://github.com/ateymoori/oh-my-android) [🌐](https://royan.se/work/oh-my-android/) | macOS 上的 Android 模拟器控制面板，可切换字体缩放、RTL、TalkBack 和网络条件，通过 Layout Inspector 查看布局，并提供 MCP 接口。 |
+| **whatishipped** [🐙](https://github.com/selan-ai/whatishipped) | Claude Code 技能，按应用实际发布的样子重建移动应用 UI：从 iOS 或 Android 应用的代码中绘制每个屏幕、状态、组件和用户旅程，并对照应用自己的截图校验。 |
 
 ---
 

@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "categories": [
     {
       "id": "android-official",
@@ -5270,6 +5270,26 @@
       ],
       "quality": 4,
       "added_date": "2026-11-09"
+    },
+    {
+      "id": "logbrew",
+      "name": "LogBrew",
+      "category": "tools",
+      "author": "LogBrewCo",
+      "desc": "应用监控、错误追踪、日志与分布式链路追踪平台。提供 MIT 开源 Kotlin/Android SDK 与崩溃/ANR 上报指南，React Native 支持 Android 原生崩溃捕获，并通过托管 MCP 服务器 https://logbrew.co/mcp 让 AI 编程助手排查生产问题。免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡。",
+      "links": {
+        "github": "https://github.com/LogBrewCo/sdk/tree/main/kotlin/logbrew-kotlin",
+        "website": "https://docs.logbrew.co/guides/android"
+      },
+      "tags": [
+        "android",
+        "kotlin",
+        "crash-reporting",
+        "observability",
+        "mcp"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-10"
     }
   ]
 }

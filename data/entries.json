@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "categories": [
     {
       "id": "android-official",
@@ -5290,6 +5290,26 @@
       ],
       "quality": 4,
       "added_date": "2026-12-10"
+    },
+    {
+      "id": "testmu-embody",
+      "name": "TestMu Embody",
+      "category": "tools",
+      "author": "LambdaTest",
+      "desc": "TestMu AI 的 AI 智能体沙盒，通过托管 MCP 服务器 https://embody-mcp.lambdatest.com/mcp 按分钟租用 Android 模拟器、真实 Android 手机、真实 iPhone、macOS 虚拟机中的 iOS 模拟器、macOS 和 Linux 桌面。AI 编程助手可安装构建、截图并点击输入、读取 logcat 等设备日志，在模拟器上执行 shell 命令，每次租用结束后设备会被清空。托管服务，免费方案含 500 积分，无需绑卡。",
+      "links": {
+        "github": "https://github.com/LambdaTest/embody",
+        "website": "https://www.testmuai.com/embody/"
+      },
+      "tags": [
+        "android",
+        "emulator",
+        "real-device",
+        "ai-agent",
+        "mcp"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-16"
     }
   ]
 }

@@ -5290,6 +5290,28 @@
       ],
       "quality": 4,
       "added_date": "2026-12-10"
+    },
+    {
+      "id": "codex-go",
+      "name": "codex go",
+      "category": "tools",
+      "author": "Chongyang",
+      "desc": "开源安卓本机 Codex CLI + 端侧 Skydive 级后台虚拟屏自动化内核（Android 10–17，Shizuku/无线调试一键配置，免 Root，多模型 BYOK 热切）",
+      "links": {
+        "github": "https://github.com/chongyangzhang92-hub/codex-go",
+        "website": "https://solnext.app"
+      },
+      "tags": [
+        "android",
+        "codex",
+        "ai-agent",
+        "shizuku",
+        "virtual-display",
+        "kotlin",
+        "rust"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-19"
     }
   ]
 }

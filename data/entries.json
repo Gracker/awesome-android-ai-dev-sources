@@ -5290,6 +5290,30 @@
       ],
       "quality": 4,
       "added_date": "2026-12-10"
+    },
+    {
+      "id": "lynx-tech-blog",
+      "name": "Lynx 的技术博客",
+      "category": "ai",
+      "author": "Lynx",
+      "desc": "中英双语 AI 工程与技术博客（8,626 篇文章，含 140 篇多 Agent 深度研究与基准实测），持续跟踪 LLM 模型发布、开源工具与工程实践，提供 50 篇精简双语 RSS 与 410 款 AI 工具索引。",
+      "links": {
+        "website": "https://blog.lynxflow.co/",
+        "rss": "https://blog.lynxflow.co/index.xml"
+      },
+      "tags": [
+        "ai",
+        "llm",
+        "benchmarks",
+        "open-source",
+        "engineering"
+      ],
+      "quality": 4,
+      "readme": {
+        "eligible": true,
+        "reason": "长期更新的 AI 工程与深度研究博客"
+      },
+      "added_date": "2026-12-24"
     }
   ]
 }

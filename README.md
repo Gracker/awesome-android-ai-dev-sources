@@ -230,6 +230,7 @@
 | **kevinsxu** [𝕏](https://x.com/kevinsxu) | 开源AI的必要性与重要性分析，反对禁止开源AI的观点 |
 | **PastAGI** [🌐](https://pastagi.com) [📡](https://pastagi.com/rss.xml) | 面向 AI 开发者的英文博客，讨论模型评测、推理成本和工程取舍，提供 RSS。 |
 | **AI Weekly** [📬](https://aiweekly.co/) [📡](https://aiweekly.co/feed) | 英文 AI 通讯，按期整理模型研究、工程应用和行业动态，提供 RSS。 |
+| **Lynx 的技术博客** [🌐](https://blog.lynxflow.co/) [📡](https://blog.lynxflow.co/index.xml) | 中英双语 AI 工程、LLM 评测与深度研究博客（8,626 篇含 140 篇深度研究基准），配套 410 款 AI 工具索引 |
 
 <a id="generaltech"></a>
 ## 💻 优质技术博客

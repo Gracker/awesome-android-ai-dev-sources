@@ -5290,6 +5290,26 @@
       ],
       "quality": 4,
       "added_date": "2026-12-10"
+    },
+    {
+      "id": "alook",
+      "name": "Alook",
+      "category": "ai",
+      "author": "Alook Team",
+      "desc": "开源（Apache-2.0）团队与社区协同 IM 平台及本地多 Agent 协作工作空间，免费零席位税、无需自备 Agent 即可上手，并可通过 @alook/daemon 把本机 Claude Code、Codex、OpenCode、Gemini CLI 接入共享房间，支持手机/网页远程协同且代码与密钥保留在本机。",
+      "links": {
+        "website": "https://alook.ai",
+        "github": "https://github.com/alookai/alook"
+      },
+      "tags": [
+        "ai",
+        "coding-agents",
+        "team-chat",
+        "open-source",
+        "multi-agent"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-25"
     }
   ]
 }

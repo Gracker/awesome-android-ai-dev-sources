@@ -1,6 +1,6 @@
 # Awesome Android AI Dev Sources
 
-![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-246-blue)
+![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-247-blue)
 
 > 面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。
 
@@ -155,7 +155,7 @@
 
 <a id="ai"></a>
 ## 🧠 AI & LLM
-*模型、端侧推理、评测与 AI 工程实践* · 71 个源
+*模型、端侧推理、评测与 AI 工程实践* · 72 个源
 
 | 信息源 | 描述 |
 |--------|------|
@@ -230,6 +230,7 @@
 | **kevinsxu** [𝕏](https://x.com/kevinsxu) | 开源AI的必要性与重要性分析，反对禁止开源AI的观点 |
 | **PastAGI** [🌐](https://pastagi.com) [📡](https://pastagi.com/rss.xml) | 面向 AI 开发者的英文博客，讨论模型评测、推理成本和工程取舍，提供 RSS。 |
 | **AI Weekly** [📬](https://aiweekly.co/) [📡](https://aiweekly.co/feed) | 英文 AI 通讯，按期整理模型研究、工程应用和行业动态，提供 RSS。 |
+| **Alook** [🌐](https://alook.ai) [🐙](https://github.com/alookai/alook) | 开源（Apache-2.0）团队与社区协同 IM 平台与本地多 Agent 工作空间，免费零席位税，可通过 `@alook/daemon` 把本机 Claude Code、Codex、OpenCode、Gemini CLI 接入共享频道并支持移动端远程协同。 |
 
 <a id="generaltech"></a>
 ## 💻 优质技术博客

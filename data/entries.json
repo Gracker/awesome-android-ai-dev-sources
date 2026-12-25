@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-10",
+  "updated": "2026-12-26",
   "categories": [
     {
       "id": "android-official",
@@ -5290,6 +5290,26 @@
       ],
       "quality": 4,
       "added_date": "2026-12-10"
+    },
+    {
+      "id": "droidxray",
+      "name": "DroidXRay",
+      "category": "tools",
+      "author": "XueHua-s",
+      "desc": "Apache-2.0 开源的 Android 进程内调试运行时（支持原生、React Native、Flutter、KMP）。Debug 包两行 Gradle 依赖即可免 Root 在本地端口同时提供 113 KB 浏览器 7 面板工作台与 14 个 AI MCP 工具，支持 OkHttp 抓包与免重编在线 Mock、SQLite/Room/SQLCipher 行内改表与一键导 .db、SP/DataStore/腾讯 MMKV 读写、真机画面与 Jetpack Compose 语义树透视及闪退现场留存；正式包 droidxray-noop 空壳 DEX 增量实测仅 +392 B / 0 B。提供免连真机在线交互试玩沙盒 https://droidxray.pages.dev/demo/?lang=zh-CN 。",
+      "links": {
+        "github": "https://github.com/XueHua-s/DroidXRay",
+        "website": "https://droidxray.pages.dev/zh/"
+      },
+      "tags": [
+        "android",
+        "kotlin",
+        "debugging",
+        "mcp",
+        "jetpack-compose"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-26"
     }
   ]
 }

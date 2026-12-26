@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-10",
+  "updated": "2026-12-26",
   "categories": [
     {
       "id": "android-official",
@@ -5290,6 +5290,26 @@
       ],
       "quality": 4,
       "added_date": "2026-12-10"
+    },
+    {
+      "id": "ai-pricing-mcp",
+      "name": "AI Pricing MCP & Error Reference",
+      "category": "ai",
+      "author": "suzhe-ai",
+      "desc": "MIT / CC BY 4.0 开源大模型 API 计费与排障参考：提供免鉴权只读 Streamable HTTP MCP 端点（https://suzhe.ai/mcp）与 PyPI 包 suzhe-ai-pricing，支持 OpenAI / Anthropic / Google / DeepSeek 超 272K 长上下文阶跃倍率、Prompt Cache 盈亏临界点测算及 HTTP 400/429/529 错误码速查，已合入 public-apis。",
+      "links": {
+        "github": "https://github.com/suzhe-ai/ai-pricing-mcp",
+        "website": "https://suzhe-ai.github.io/ai-pricing-index/"
+      },
+      "tags": [
+        "ai",
+        "llm-pricing",
+        "mcp",
+        "error-codes",
+        "developer-tools"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-26"
     }
   ]
 }

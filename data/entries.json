@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "android-official",
@@ -5430,6 +5430,25 @@
       ],
       "quality": 4,
       "added_date": "2026-12-27"
+    },
+    {
+      "id": "arcmira-youtube-mcp",
+      "name": "Arcmira YouTube MCP Token Budget Lab",
+      "category": "ai",
+      "author": "Arcmira",
+      "desc": "交互式工具，可调整视频数量和时长，对比读取完整字幕、按固定长度分块检索和提取带时间戳的片段时的预估 Token 用量和上下文占用率。",
+      "links": {
+        "website": "https://arcmira.com/speech-glossary/spoken-nlp/youtube-mcp"
+      },
+      "tags": [
+        "ai",
+        "mcp",
+        "youtube",
+        "rag",
+        "context-engineering"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-28"
     }
   ]
 }

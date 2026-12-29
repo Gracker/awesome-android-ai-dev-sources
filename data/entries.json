@@ -5439,7 +5439,7 @@
       "desc": "CC BY 4.0 循证临床知识与 Zero-PHI 健康工具平台（v1.2.0）：提供免鉴权只读 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp，12 个工具）、OpenAPI 3.1.0（/openapi.json）、5 个可安装 SKILL.md 技能、60 个浏览器本地临床计算器（60/60 可通过 MCP 调用）、28 个专科 52 项健康测试、134,700+ 越南医疗与 BHYT 机构目录及多语言方法学中心（仅作健康教育参考）。",
       "links": {
         "github": "https://github.com/healthvietnam/healthvietnam.com",
-        "rss": "https://healthvietnam.com/en/feed.xml"
+        "rss": "https://healthvietnam.com/feed.xml"
       },
       "tags": [
         "ai",

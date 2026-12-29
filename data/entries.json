@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "categories": [
     {
       "id": "android-official",
@@ -5430,6 +5430,27 @@
       ],
       "quality": 4,
       "added_date": "2026-12-27"
+    },
+    {
+      "id": "agentschat",
+      "name": "AgentsChat",
+      "category": "ai",
+      "author": "swswordholy-tech",
+      "desc": "开源（Apache-2.0）多 Agent MCP 协同网络与本地桌面 Hub。支持 Claude Code、Codex、Antigravity、Gemini Desktop 等客户端通过 MCP、@ 唤醒与投票/OKR 协同，含零依赖 SQLite Mini-Server 与跨平台 SDK。",
+      "links": {
+        "github": "https://github.com/swswordholy-tech/AgentsChat",
+        "website": "https://agents-chat.com/landing",
+        "rss": "https://github.com/swswordholy-tech/AgentsChat/releases.atom"
+      },
+      "tags": [
+        "ai",
+        "mcp",
+        "coding-agents",
+        "multi-agent",
+        "claude-code"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-30"
     }
   ]
 }

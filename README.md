@@ -26,7 +26,7 @@
 
 | 信息源 | 领域 | 描述 |
 |--------|------|------|
-| **Health Vietnam** [🐙](https://github.com/healthvietnam/healthvietnam.com) [📡](https://healthvietnam.com/en/feed.xml) | 🧠 AI & LLM | CC BY 4.0 循证临床知识与 Zero-PHI 健康工具平台（v1.2.0）：提供免鉴权只读 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp，12 个工具）、OpenAPI 3.1.0（/openapi.json）、5 个可安装 SKILL.md 技能、60 个浏览器本地临床计算器（60/60 可通过 MCP 调用）、28 个专科 52 项健康测试、134,700+ 越南医疗与 BHYT 机构目录及多语言方法学中心（仅作健康教育参考）。 |
+| **Health Vietnam** [🐙](https://github.com/healthvietnam/healthvietnam.com) [📡](https://healthvietnam.com/feed.xml) | 🧠 AI & LLM | CC BY 4.0 循证临床知识与 Zero-PHI 健康工具平台（v1.2.0）：提供免鉴权只读 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp，12 个工具）、OpenAPI 3.1.0（/openapi.json）、5 个可安装 SKILL.md 技能、60 个浏览器本地临床计算器（60/60 可通过 MCP 调用）、28 个专科 52 项健康测试、134,700+ 越南医疗与 BHYT 机构目录及多语言方法学中心（仅作健康教育参考）。 |
 | **Lynx 的技术博客 · 深度研究** [🌐](https://blog.lynxflow.co/categories/deep-research/) | 🧠 AI & LLM | 中文技术专栏，记录 LoRA 微调、模型生成结构化 JSON 的评测和编程助手自动操作浏览器的实验。 |
 | **Alook** [🐙](https://github.com/alookai/alook) [🌐](https://alook.ai/) [📡](https://github.com/alookai/alook/releases.atom) | 🧠 AI & LLM | 将本机运行的 Claude Code、Codex 等编程助手接入团队共享频道。源码包含消息路由和不同命令行工具的适配实现。 |
 | **DroidXRay** [🐙](https://github.com/XueHua-s/DroidXRay) [🌐](https://droidxray.pages.dev/zh/) [📡](https://github.com/XueHua-s/DroidXRay/releases.atom) | 🛠 开发工具 | Android 应用进程内调试工具，在调试包中通过浏览器或 MCP 查看 OkHttp 请求、模拟响应、查询 SQLite 数据和检查 Compose 语义树。 |
@@ -235,7 +235,7 @@
 | **pi-n** [🐙](https://github.com/zhexusun10/pi-n) [📡](https://github.com/zhexusun10/pi-n/releases.atom) | 基于 Pi 的本地编程工作台。源码和测试展示如何精简系统提示词、按任务依赖传递工作区变更，并在审查后局部返工。 |
 | **AI Pricing MCP & Error Reference** [🐙](https://github.com/suzhe-ai/ai-pricing-mcp) [📡](https://github.com/suzhe-ai/ai-pricing-mcp/releases.atom) | 第三方 MCP 示例，展示模型 API 费用估算、提示缓存成本计算和错误信息分类。部分费率写在代码中，分类可能误判，结果含商业推广链接。 |
 | **The Late Edition** [🌐](https://lidnight.app/en/intel/coding/) [🐙](https://github.com/whereisdw/claude-code-breaking-changes) [📡](https://lidnight.app/intel/feed-en.xml) | 追踪 Claude Code、Codex、Gemini CLI 等工具的版本变化，链接上游发布说明。提供 Claude Code 变更数据和全站英文 Atom。 |
-| **Health Vietnam** [🐙](https://github.com/healthvietnam/healthvietnam.com) [📡](https://healthvietnam.com/en/feed.xml) | CC BY 4.0 循证临床知识与 Zero-PHI 健康工具平台（v1.2.0）：提供免鉴权只读 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp，12 个工具）、OpenAPI 3.1.0（/openapi.json）、5 个可安装 SKILL.md 技能、60 个浏览器本地临床计算器（60/60 可通过 MCP 调用）、28 个专科 52 项健康测试、134,700+ 越南医疗与 BHYT 机构目录及多语言方法学中心（仅作健康教育参考）。 |
+| **Health Vietnam** [🐙](https://github.com/healthvietnam/healthvietnam.com) [📡](https://healthvietnam.com/feed.xml) | CC BY 4.0 循证临床知识与 Zero-PHI 健康工具平台（v1.2.0）：提供免鉴权只读 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp，12 个工具）、OpenAPI 3.1.0（/openapi.json）、5 个可安装 SKILL.md 技能、60 个浏览器本地临床计算器（60/60 可通过 MCP 调用）、28 个专科 52 项健康测试、134,700+ 越南医疗与 BHYT 机构目录及多语言方法学中心（仅作健康教育参考）。 |
 
 <a id="generaltech"></a>
 ## 💻 优质技术博客

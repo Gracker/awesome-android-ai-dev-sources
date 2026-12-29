@@ -1,6 +1,6 @@
 # Awesome Android AI Dev Sources
 
-![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-253-blue)
+![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-254-blue)
 
 > 面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。
 
@@ -22,10 +22,11 @@
 ---
 
 ## 🔥 最近收录
-> 按收录日期排列 · 目录更新于 2026-12-27
+> 按收录日期排列 · 目录更新于 2026-12-29
 
 | 信息源 | 领域 | 描述 |
 |--------|------|------|
+| **Health Vietnam** [🐙](https://github.com/healthvietnam/healthvietnam.com) [📡](https://healthvietnam.com/en/feed.xml) | 🧠 AI & LLM | CC BY 4.0 循证临床知识与 Zero-PHI 健康工具平台（v1.2.0）：提供免鉴权只读 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp，12 个工具）、OpenAPI 3.1.0（/openapi.json）、5 个可安装 SKILL.md 技能、60 个浏览器本地临床计算器（60/60 可通过 MCP 调用）、28 个专科 52 项健康测试、134,700+ 越南医疗与 BHYT 机构目录及多语言方法学中心（仅作健康教育参考）。 |
 | **Lynx 的技术博客 · 深度研究** [🌐](https://blog.lynxflow.co/categories/deep-research/) | 🧠 AI & LLM | 中文技术专栏，记录 LoRA 微调、模型生成结构化 JSON 的评测和编程助手自动操作浏览器的实验。 |
 | **Alook** [🐙](https://github.com/alookai/alook) [🌐](https://alook.ai/) [📡](https://github.com/alookai/alook/releases.atom) | 🧠 AI & LLM | 将本机运行的 Claude Code、Codex 等编程助手接入团队共享频道。源码包含消息路由和不同命令行工具的适配实现。 |
 | **DroidXRay** [🐙](https://github.com/XueHua-s/DroidXRay) [🌐](https://droidxray.pages.dev/zh/) [📡](https://github.com/XueHua-s/DroidXRay/releases.atom) | 🛠 开发工具 | Android 应用进程内调试工具，在调试包中通过浏览器或 MCP 查看 OkHttp 请求、模拟响应、查询 SQLite 数据和检查 Compose 语义树。 |
@@ -35,7 +36,6 @@
 | **The Late Edition** [🌐](https://lidnight.app/en/intel/coding/) [🐙](https://github.com/whereisdw/claude-code-breaking-changes) [📡](https://lidnight.app/intel/feed-en.xml) | 🧠 AI & LLM | 追踪 Claude Code、Codex、Gemini CLI 等工具的版本变化，链接上游发布说明。提供 Claude Code 变更数据和全站英文 Atom。 |
 | **LogBrew** [🐙](https://github.com/LogBrewCo/sdk/tree/main/kotlin/logbrew-kotlin) [🌐](https://docs.logbrew.co/guides/android) | 🛠 开发工具 | 应用监控、错误追踪、日志与分布式链路追踪平台。提供 MIT 开源 Kotlin/Android SDK 与崩溃/ANR 上报指南，React Native 支持 Android 原生崩溃捕获，并通过托管 MCP 服务器 https://logbrew.co/mcp 让 AI 编程助手排查生产问题。免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡。 |
 | **x-crawl** [🐙](https://github.com/coder-hxl/x-crawl) [🌐](https://coder-hxl.github.io/x-crawl/) | 🛠 开发工具 | Node.js 网页数据处理库，项目文档展示如何结合 Ollama 或 OpenAI，从网页内容提取所需字段。 |
-| **Android Skills** [🌐](https://developer.android.com/tools/agents/android-skills) [🐙](https://github.com/android/skills) | 🤖 Android 官方资源 | Android 官方的编码助手技能目录，按开发任务提供指引，可查阅技能源码及使用方式。 |
 
 <a id="androidofficial"></a>
 ## 🤖 Android 官方资源
@@ -155,7 +155,7 @@
 
 <a id="ai"></a>
 ## 🧠 AI & LLM
-*模型、端侧推理、评测与 AI 工程实践* · 76 个源
+*模型、端侧推理、评测与 AI 工程实践* · 77 个源
 
 | 信息源 | 描述 |
 |--------|------|
@@ -235,6 +235,7 @@
 | **pi-n** [🐙](https://github.com/zhexusun10/pi-n) [📡](https://github.com/zhexusun10/pi-n/releases.atom) | 基于 Pi 的本地编程工作台。源码和测试展示如何精简系统提示词、按任务依赖传递工作区变更，并在审查后局部返工。 |
 | **AI Pricing MCP & Error Reference** [🐙](https://github.com/suzhe-ai/ai-pricing-mcp) [📡](https://github.com/suzhe-ai/ai-pricing-mcp/releases.atom) | 第三方 MCP 示例，展示模型 API 费用估算、提示缓存成本计算和错误信息分类。部分费率写在代码中，分类可能误判，结果含商业推广链接。 |
 | **The Late Edition** [🌐](https://lidnight.app/en/intel/coding/) [🐙](https://github.com/whereisdw/claude-code-breaking-changes) [📡](https://lidnight.app/intel/feed-en.xml) | 追踪 Claude Code、Codex、Gemini CLI 等工具的版本变化，链接上游发布说明。提供 Claude Code 变更数据和全站英文 Atom。 |
+| **Health Vietnam** [🐙](https://github.com/healthvietnam/healthvietnam.com) [📡](https://healthvietnam.com/en/feed.xml) | CC BY 4.0 循证临床知识与 Zero-PHI 健康工具平台（v1.2.0）：提供免鉴权只读 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp，12 个工具）、OpenAPI 3.1.0（/openapi.json）、5 个可安装 SKILL.md 技能、60 个浏览器本地临床计算器（60/60 可通过 MCP 调用）、28 个专科 52 项健康测试、134,700+ 越南医疗与 BHYT 机构目录及多语言方法学中心（仅作健康教育参考）。 |
 
 <a id="generaltech"></a>
 ## 💻 优质技术博客

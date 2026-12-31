@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "android-official",
@@ -5430,6 +5430,28 @@
       ],
       "quality": 4,
       "added_date": "2026-12-27"
+    },
+    {
+      "id": "lumio-agent-spec",
+      "name": "LumioAgentSpec",
+      "category": "tools",
+      "author": "LumioGames",
+      "desc": "MIT 开源的跨 AI 编程 Agent（Claude Code、Codex、Cursor、GitHub Copilot、Grok）项目规范与对抗审查框架：将规则、架构决策与任务进度沉淀在仓库 `.spec/` 目录中，并提供 Agent Plugins 1.0.0 技能包与自动化校验门禁，切换工具不丢上下文。",
+      "links": {
+        "github": "https://github.com/LumioGames/LumioAgentSpec",
+        "rss": "https://github.com/LumioGames/LumioAgentSpec/releases.atom"
+      },
+      "tags": [
+        "ai",
+        "coding-agents",
+        "spec-driven",
+        "claude-code",
+        "codex",
+        "cursor",
+        "agent-plugins"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-31"
     }
   ]
 }

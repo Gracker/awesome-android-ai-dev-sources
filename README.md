@@ -1,6 +1,6 @@
 # Awesome Android AI Dev Sources
 
-![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-253-blue)
+![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-254-blue)
 
 > 面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。
 
@@ -22,10 +22,11 @@
 ---
 
 ## 🔥 最近收录
-> 按收录日期排列 · 目录更新于 2026-12-27
+> 按收录日期排列 · 目录更新于 2026-12-31
 
 | 信息源 | 领域 | 描述 |
 |--------|------|------|
+| **LumioAgentSpec** [🐙](https://github.com/LumioGames/LumioAgentSpec) [📡](https://github.com/LumioGames/LumioAgentSpec/releases.atom) | 🛠 开发工具 | MIT 开源的跨 AI 编程 Agent（Claude Code、Codex、Cursor、GitHub Copilot、Grok）项目规范与对抗审查框架：将规则、架构决策与任务进度沉淀在仓库 `.spec/` 目录中，并提供 Agent Plugins 1.0.0 技能包与自动化校验门禁，切换工具不丢上下文。 |
 | **Lynx 的技术博客 · 深度研究** [🌐](https://blog.lynxflow.co/categories/deep-research/) | 🧠 AI & LLM | 中文技术专栏，记录 LoRA 微调、模型生成结构化 JSON 的评测和编程助手自动操作浏览器的实验。 |
 | **Alook** [🐙](https://github.com/alookai/alook) [🌐](https://alook.ai/) [📡](https://github.com/alookai/alook/releases.atom) | 🧠 AI & LLM | 将本机运行的 Claude Code、Codex 等编程助手接入团队共享频道。源码包含消息路由和不同命令行工具的适配实现。 |
 | **DroidXRay** [🐙](https://github.com/XueHua-s/DroidXRay) [🌐](https://droidxray.pages.dev/zh/) [📡](https://github.com/XueHua-s/DroidXRay/releases.atom) | 🛠 开发工具 | Android 应用进程内调试工具，在调试包中通过浏览器或 MCP 查看 OkHttp 请求、模拟响应、查询 SQLite 数据和检查 Compose 语义树。 |
@@ -35,7 +36,6 @@
 | **The Late Edition** [🌐](https://lidnight.app/en/intel/coding/) [🐙](https://github.com/whereisdw/claude-code-breaking-changes) [📡](https://lidnight.app/intel/feed-en.xml) | 🧠 AI & LLM | 追踪 Claude Code、Codex、Gemini CLI 等工具的版本变化，链接上游发布说明。提供 Claude Code 变更数据和全站英文 Atom。 |
 | **LogBrew** [🐙](https://github.com/LogBrewCo/sdk/tree/main/kotlin/logbrew-kotlin) [🌐](https://docs.logbrew.co/guides/android) | 🛠 开发工具 | 应用监控、错误追踪、日志与分布式链路追踪平台。提供 MIT 开源 Kotlin/Android SDK 与崩溃/ANR 上报指南，React Native 支持 Android 原生崩溃捕获，并通过托管 MCP 服务器 https://logbrew.co/mcp 让 AI 编程助手排查生产问题。免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡。 |
 | **x-crawl** [🐙](https://github.com/coder-hxl/x-crawl) [🌐](https://coder-hxl.github.io/x-crawl/) | 🛠 开发工具 | Node.js 网页数据处理库，项目文档展示如何结合 Ollama 或 OpenAI，从网页内容提取所需字段。 |
-| **Android Skills** [🌐](https://developer.android.com/tools/agents/android-skills) [🐙](https://github.com/android/skills) | 🤖 Android 官方资源 | Android 官方的编码助手技能目录，按开发任务提供指引，可查阅技能源码及使用方式。 |
 
 <a id="androidofficial"></a>
 ## 🤖 Android 官方资源
@@ -292,7 +292,7 @@
 
 <a id="tools"></a>
 ## 🛠 开发工具
-*性能分析、调试、开发效率工具* · 35 个源
+*性能分析、调试、开发效率工具* · 36 个源
 
 | 信息源 | 描述 |
 |--------|------|
@@ -331,6 +331,7 @@
 | **Oh My Android** [🐙](https://github.com/ateymoori/oh-my-android) [🌐](https://royan.se/work/oh-my-android/) | macOS 上的 Android 模拟器控制面板，可切换字体缩放、RTL、TalkBack 和网络条件，通过 Layout Inspector 查看布局，并提供 MCP 接口。 |
 | **LogBrew** [🐙](https://github.com/LogBrewCo/sdk/tree/main/kotlin/logbrew-kotlin) [🌐](https://docs.logbrew.co/guides/android) | 应用监控、错误追踪、日志与分布式链路追踪平台。提供 MIT 开源 Kotlin/Android SDK 与崩溃/ANR 上报指南，React Native 支持 Android 原生崩溃捕获，并通过托管 MCP 服务器 https://logbrew.co/mcp 让 AI 编程助手排查生产问题。免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡。 |
 | **DroidXRay** [🐙](https://github.com/XueHua-s/DroidXRay) [🌐](https://droidxray.pages.dev/zh/) [📡](https://github.com/XueHua-s/DroidXRay/releases.atom) | Android 应用进程内调试工具，在调试包中通过浏览器或 MCP 查看 OkHttp 请求、模拟响应、查询 SQLite 数据和检查 Compose 语义树。 |
+| **LumioAgentSpec** [🐙](https://github.com/LumioGames/LumioAgentSpec) [📡](https://github.com/LumioGames/LumioAgentSpec/releases.atom) | MIT 开源的跨 AI 编程 Agent（Claude Code、Codex、Cursor、GitHub Copilot、Grok）项目规范与对抗审查框架：将规则、架构决策与任务进度沉淀在仓库 `.spec/` 目录中，并提供 Agent Plugins 1.0.0 技能包与自动化校验门禁，切换工具不丢上下文。 |
 
 ---
 

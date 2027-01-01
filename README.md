@@ -1,6 +1,6 @@
 # Awesome Android AI Dev Sources
 
-![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-253-blue)
+![GitHub stars](https://img.shields.io/github/stars/Gracker/awesome-android-ai-dev-sources?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/Gracker/awesome-android-ai-dev-sources) ![Sources](https://img.shields.io/badge/信息源-254-blue)
 
 > 面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。
 
@@ -33,9 +33,9 @@
 | **AI Pricing MCP & Error Reference** [🐙](https://github.com/suzhe-ai/ai-pricing-mcp) [📡](https://github.com/suzhe-ai/ai-pricing-mcp/releases.atom) | 🧠 AI & LLM | 第三方 MCP 示例，展示模型 API 费用估算、提示缓存成本计算和错误信息分类。部分费率写在代码中，分类可能误判，结果含商业推广链接。 |
 | **X 破茧 · 软件开发** [🌐](https://articles.xdecocoon.com/industries/软件开发/) [🐙](https://github.com/AprogrammingEnthusiast/xdecocoon) | 💻 优质技术博客 | 按收藏量整理 X 上的软件工程长文，涵盖代码审查和 Agent 评测。提供中英文 AI 辅助摘要、作者、日期及原文链接。 |
 | **The Late Edition** [🌐](https://lidnight.app/en/intel/coding/) [🐙](https://github.com/whereisdw/claude-code-breaking-changes) [📡](https://lidnight.app/intel/feed-en.xml) | 🧠 AI & LLM | 追踪 Claude Code、Codex、Gemini CLI 等工具的版本变化，链接上游发布说明。提供 Claude Code 变更数据和全站英文 Atom。 |
+| **TestMu Embody** [🐙](https://github.com/LambdaTest/embody) [🌐](https://www.testmuai.com/embody/) | 🛠 开发工具 | TestMu AI 的 AI 智能体沙盒，通过托管 MCP 服务器 https://embody-mcp.lambdatest.com/mcp 按分钟租用 Android 模拟器、真实 Android 手机、真实 iPhone、macOS 虚拟机中的 iOS 模拟器、macOS 和 Linux 桌面。AI 编程助手可安装构建、截图并点击输入、读取 logcat 等设备日志，在模拟器上执行 shell 命令，每次租用结束后设备会被清空。托管服务，免费方案含一次性 500 积分，无需绑卡；真机需付费方案。 |
 | **LogBrew** [🐙](https://github.com/LogBrewCo/sdk/tree/main/kotlin/logbrew-kotlin) [🌐](https://docs.logbrew.co/guides/android) | 🛠 开发工具 | 应用监控、错误追踪、日志与分布式链路追踪平台。提供 MIT 开源 Kotlin/Android SDK 与崩溃/ANR 上报指南，React Native 支持 Android 原生崩溃捕获，并通过托管 MCP 服务器 https://logbrew.co/mcp 让 AI 编程助手排查生产问题。免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡。 |
 | **x-crawl** [🐙](https://github.com/coder-hxl/x-crawl) [🌐](https://coder-hxl.github.io/x-crawl/) | 🛠 开发工具 | Node.js 网页数据处理库，项目文档展示如何结合 Ollama 或 OpenAI，从网页内容提取所需字段。 |
-| **Android Skills** [🌐](https://developer.android.com/tools/agents/android-skills) [🐙](https://github.com/android/skills) | 🤖 Android 官方资源 | Android 官方的编码助手技能目录，按开发任务提供指引，可查阅技能源码及使用方式。 |
 
 <a id="androidofficial"></a>
 ## 🤖 Android 官方资源
@@ -292,7 +292,7 @@
 
 <a id="tools"></a>
 ## 🛠 开发工具
-*性能分析、调试、开发效率工具* · 35 个源
+*性能分析、调试、开发效率工具* · 36 个源
 
 | 信息源 | 描述 |
 |--------|------|
@@ -330,6 +330,7 @@
 | **harmony-next.skills** [🐙](https://github.com/linhay/harmony-next.skills) | 面向 AI 编程助手的 HarmonyOS NEXT 开发者技能包，提供本地 ArkTS/ArkUI/API 参考、DevEco/Emulator/HDC 自动化、UI/UX 审计和 smoke test 模板 |
 | **Oh My Android** [🐙](https://github.com/ateymoori/oh-my-android) [🌐](https://royan.se/work/oh-my-android/) | macOS 上的 Android 模拟器控制面板，可切换字体缩放、RTL、TalkBack 和网络条件，通过 Layout Inspector 查看布局，并提供 MCP 接口。 |
 | **LogBrew** [🐙](https://github.com/LogBrewCo/sdk/tree/main/kotlin/logbrew-kotlin) [🌐](https://docs.logbrew.co/guides/android) | 应用监控、错误追踪、日志与分布式链路追踪平台。提供 MIT 开源 Kotlin/Android SDK 与崩溃/ANR 上报指南，React Native 支持 Android 原生崩溃捕获，并通过托管 MCP 服务器 https://logbrew.co/mcp 让 AI 编程助手排查生产问题。免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡。 |
+| **TestMu Embody** [🐙](https://github.com/LambdaTest/embody) [🌐](https://www.testmuai.com/embody/) | TestMu AI 的 AI 智能体沙盒，通过托管 MCP 服务器 https://embody-mcp.lambdatest.com/mcp 按分钟租用 Android 模拟器、真实 Android 手机、真实 iPhone、macOS 虚拟机中的 iOS 模拟器、macOS 和 Linux 桌面。AI 编程助手可安装构建、截图并点击输入、读取 logcat 等设备日志，在模拟器上执行 shell 命令，每次租用结束后设备会被清空。托管服务，免费方案含一次性 500 积分，无需绑卡；真机需付费方案。 |
 | **DroidXRay** [🐙](https://github.com/XueHua-s/DroidXRay) [🌐](https://droidxray.pages.dev/zh/) [📡](https://github.com/XueHua-s/DroidXRay/releases.atom) | Android 应用进程内调试工具，在调试包中通过浏览器或 MCP 查看 OkHttp 请求、模拟响应、查询 SQLite 数据和检查 Compose 语义树。 |
 
 ---

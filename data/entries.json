@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "categories": [
     {
       "id": "android-official",
@@ -5430,6 +5430,26 @@
       ],
       "quality": 4,
       "added_date": "2026-12-27"
+    },
+    {
+      "id": "appcanto",
+      "name": "Appcanto",
+      "category": "tools",
+      "author": "Younkyum",
+      "desc": "面向 Android 与 iOS 独立开发者的应用营收、结算日历、ASO 排名与只读远程 MCP（https://api.appcanto.com/mcp）平台。统一接入 Google Play Console、App Store Connect、AdMob、AdSense 与 GA4，提供 21 个 MCP 工具（12 个只读分析 + 9 个管理）供 Claude Code 和 Cursor 通过 Personal Bearer token（act_...）查询数据，无需在本地保存商店后台密钥；提供免费版（$0）及 Pro/Max 付费方案与免登录网页手续费/结算计算器。",
+      "links": {
+        "website": "https://appcanto.com/en",
+        "github": "https://github.com/Younkyum/appcanto-mcp"
+      },
+      "tags": [
+        "android",
+        "google-play",
+        "mcp",
+        "analytics",
+        "admob"
+      ],
+      "quality": 4,
+      "added_date": "2027-01-01"
     }
   ]
 }

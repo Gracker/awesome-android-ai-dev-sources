@@ -2,7 +2,7 @@
   "schema": "3.0",
   "name": "Awesome Android AI Dev Sources",
   "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
-  "updated": "2026-12-16",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "android-official",
@@ -5296,7 +5296,7 @@
       "name": "TestMu Embody",
       "category": "tools",
       "author": "LambdaTest",
-      "desc": "TestMu AI 的 AI 智能体沙盒，通过托管 MCP 服务器 https://embody-mcp.lambdatest.com/mcp 按分钟租用 Android 模拟器、真实 Android 手机、真实 iPhone、macOS 虚拟机中的 iOS 模拟器、macOS 和 Linux 桌面。AI 编程助手可安装构建、截图并点击输入、读取 logcat 等设备日志，在模拟器上执行 shell 命令，每次租用结束后设备会被清空。托管服务，免费方案含 500 积分，无需绑卡。",
+      "desc": "TestMu AI 的 AI 智能体沙盒，通过托管 MCP 服务器 https://embody-mcp.lambdatest.com/mcp 按分钟租用 Android 模拟器、真实 Android 手机、真实 iPhone、macOS 虚拟机中的 iOS 模拟器、macOS 和 Linux 桌面。AI 编程助手可安装构建、截图并点击输入、读取 logcat 等设备日志，在模拟器上执行 shell 命令，每次租用结束后设备会被清空。托管服务，免费方案含一次性 500 积分，无需绑卡；真机需付费方案。",
       "links": {
         "github": "https://github.com/LambdaTest/embody",
         "website": "https://www.testmuai.com/embody/"
@@ -5310,6 +5310,146 @@
       ],
       "quality": 4,
       "added_date": "2026-12-16"
+    },
+    {
+      "id": "lynx-tech-blog",
+      "name": "Lynx 的技术博客 · 深度研究",
+      "category": "ai",
+      "author": "Lynx",
+      "desc": "中文技术专栏，记录 LoRA 微调、模型生成结构化 JSON 的评测和编程助手自动操作浏览器的实验。",
+      "links": {
+        "blog": "https://blog.lynxflow.co/categories/deep-research/"
+      },
+      "tags": [
+        "ai",
+        "llm",
+        "evaluation",
+        "lora",
+        "coding-agents"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-27"
+    },
+    {
+      "id": "alook",
+      "name": "Alook",
+      "category": "ai",
+      "author": "alookai",
+      "desc": "将本机运行的 Claude Code、Codex 等编程助手接入团队共享频道。源码包含消息路由和不同命令行工具的适配实现。",
+      "links": {
+        "github": "https://github.com/alookai/alook",
+        "website": "https://alook.ai/",
+        "rss": "https://github.com/alookai/alook/releases.atom"
+      },
+      "tags": [
+        "ai",
+        "coding-agents",
+        "multi-agent",
+        "team-chat"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-27"
+    },
+    {
+      "id": "droidxray",
+      "name": "DroidXRay",
+      "category": "tools",
+      "author": "XueHua-s",
+      "desc": "Android 应用进程内调试工具，在调试包中通过浏览器或 MCP 查看 OkHttp 请求、模拟响应、查询 SQLite 数据和检查 Compose 语义树。",
+      "links": {
+        "github": "https://github.com/XueHua-s/DroidXRay",
+        "website": "https://droidxray.pages.dev/zh/",
+        "rss": "https://github.com/XueHua-s/DroidXRay/releases.atom"
+      },
+      "tags": [
+        "android",
+        "kotlin",
+        "debugging",
+        "mcp",
+        "jetpack-compose"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-27"
+    },
+    {
+      "id": "pi-n",
+      "name": "pi-n",
+      "category": "ai",
+      "author": "zhexusun10",
+      "desc": "基于 Pi 的本地编程工作台。源码和测试展示如何精简系统提示词、按任务依赖传递工作区变更，并在审查后局部返工。",
+      "links": {
+        "github": "https://github.com/zhexusun10/pi-n",
+        "rss": "https://github.com/zhexusun10/pi-n/releases.atom"
+      },
+      "tags": [
+        "ai",
+        "coding-agents",
+        "multi-agent",
+        "context-engineering",
+        "rust"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-27"
+    },
+    {
+      "id": "ai-pricing-mcp",
+      "name": "AI Pricing MCP & Error Reference",
+      "category": "ai",
+      "author": "suzhe-ai",
+      "desc": "第三方 MCP 示例，展示模型 API 费用估算、提示缓存成本计算和错误信息分类。部分费率写在代码中，分类可能误判，结果含商业推广链接。",
+      "links": {
+        "github": "https://github.com/suzhe-ai/ai-pricing-mcp",
+        "rss": "https://github.com/suzhe-ai/ai-pricing-mcp/releases.atom"
+      },
+      "tags": [
+        "ai",
+        "mcp",
+        "llm-pricing",
+        "prompt-caching",
+        "error-codes"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-27"
+    },
+    {
+      "id": "xdecocoon-software",
+      "name": "X 破茧 · 软件开发",
+      "category": "general-tech",
+      "author": "xdeCocoon",
+      "desc": "按收藏量整理 X 上的软件工程长文，涵盖代码审查和 Agent 评测。提供中英文 AI 辅助摘要、作者、日期及原文链接。",
+      "links": {
+        "website": "https://articles.xdecocoon.com/industries/软件开发/",
+        "github": "https://github.com/AprogrammingEnthusiast/xdecocoon"
+      },
+      "tags": [
+        "software-engineering",
+        "code-review",
+        "ai",
+        "article-index"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-27"
+    },
+    {
+      "id": "the-late-edition",
+      "name": "The Late Edition",
+      "category": "ai",
+      "author": "whereisdw",
+      "desc": "追踪 Claude Code、Codex、Gemini CLI 等工具的版本变化，链接上游发布说明。提供 Claude Code 变更数据和全站英文 Atom。",
+      "links": {
+        "website": "https://lidnight.app/en/intel/coding/",
+        "github": "https://github.com/whereisdw/claude-code-breaking-changes",
+        "rss": "https://lidnight.app/intel/feed-en.xml"
+      },
+      "tags": [
+        "ai",
+        "coding-agents",
+        "changelog",
+        "claude-code",
+        "codex"
+      ],
+      "quality": 4,
+      "added_date": "2026-12-27"
     }
   ]
 }
